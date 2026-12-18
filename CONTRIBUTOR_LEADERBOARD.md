@@ -2,7 +2,7 @@
 
 This leaderboard is generated automatically for `JiyaBatra/CODEVIBE-` by GitHub Actions.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ## Scoring
 
@@ -329,7 +329,7 @@ Last updated: 2026-12-17
 | 313 | [@tatha07](https://github.com/tatha07) | 5 | 0 | 0 | 1 |
 | 314 | [@theRkakkad](https://github.com/theRkakkad) | 5 | 0 | 0 | 1 |
 | 315 | [@tushar-pandhare](https://github.com/tushar-pandhare) | 5 | 0 | 0 | 1 |
-| 316 | [@udaycodespace](https://github.com/udaycodespace) | 5 | 0 | 0 | 1 |
+| 316 | [@ud3yhere](https://github.com/ud3yhere) | 5 | 0 | 0 | 1 |
 | 317 | [@Vaghasiya-Jemit-kanaiyalal](https://github.com/Vaghasiya-Jemit-kanaiyalal) | 5 | 0 | 0 | 1 |
 | 318 | [@vaibhav051422-collab](https://github.com/vaibhav051422-collab) | 5 | 0 | 0 | 1 |
 | 319 | [@vaishnavikhatri3](https://github.com/vaishnavikhatri3) | 5 | 0 | 0 | 1 |
