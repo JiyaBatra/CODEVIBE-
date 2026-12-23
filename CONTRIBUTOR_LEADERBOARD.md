@@ -2,7 +2,7 @@
 
 This leaderboard is generated automatically for `JiyaBatra/CODEVIBE-` by GitHub Actions.
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Scoring
 
@@ -149,9 +149,9 @@ Last updated: 2026-12-22
 | 133 | [@bhavyaxtech](https://github.com/bhavyaxtech) | 12 | 1 | 1 | 0 |
 | 134 | [@MD-Mushfiqur123](https://github.com/MD-Mushfiqur123) | 12 | 1 | 1 | 0 |
 | 135 | [@reshukushwah28](https://github.com/reshukushwah28) | 12 | 1 | 1 | 0 |
-| 136 | [@akshatsinghai6682-sketch](https://github.com/akshatsinghai6682-sketch) | 10 | 0 | 0 | 2 |
-| 137 | [@Akshayab-07](https://github.com/Akshayab-07) | 10 | 0 | 0 | 2 |
-| 138 | [@Anurag-3112](https://github.com/Anurag-3112) | 10 | 0 | 0 | 2 |
+| 136 | [@Akshayab-07](https://github.com/Akshayab-07) | 10 | 0 | 0 | 2 |
+| 137 | [@Anurag-3112](https://github.com/Anurag-3112) | 10 | 0 | 0 | 2 |
+| 138 | [@byakshat](https://github.com/byakshat) | 10 | 0 | 0 | 2 |
 | 139 | [@deepakvarma1536](https://github.com/deepakvarma1536) | 10 | 0 | 0 | 2 |
 | 140 | [@Dippp10-ally](https://github.com/Dippp10-ally) | 10 | 0 | 0 | 2 |
 | 141 | [@ghost](https://github.com/ghost) | 10 | 0 | 0 | 2 |
